@@ -9,6 +9,8 @@ hinge geometry.
 
 Suspect right away that the rigid body assumption is not valid and leads to the rubbing.
 
+![Door swing simulation](door.png)
+
 ## Physical Setup
 - Rigid door, three hinges, single generalized coordinate **θ** (angle of opening)
 - Hinge axis tilted by small angle **φ** from vertical — this is the mechanism that causes closing
